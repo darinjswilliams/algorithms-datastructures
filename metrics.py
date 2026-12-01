@@ -374,7 +374,7 @@ class LinearRegressionGDPurePython:
         return [self._predict_row(row) for row in X]
 
 
-import numpy as np
+# import numpy as np
 
 class LinearRegressionGD:
     def __init__(self, learning_rate: float = 0.1, n_iters: int = 1000):
@@ -439,9 +439,9 @@ for name, stmt in tests.items():
 
 
 
-# if __name__ == "__main__":
-#     y_true = [3, -0.5, 2, 7]
-#     y_pred = [2.5, 0.0, 2, 8]
+if __name__ == "__main__":
+    # y_true = [3, -0.5, 2, 7]
+    # y_pred = [2.5, 0.0, 2, 8]
 
 #     print("Mean Squared Error:", Metrics.mean_squared_error(y_true, y_pred))
 #     print("Mean Absolute Error:", Metrics.mean_absolute_error(y_true, y_pred))
@@ -455,8 +455,8 @@ for name, stmt in tests.items():
 #     y_pred_class = [1, 0, 0, 1]
 #     print("Accuracy Score:", Metrics.accuracy_score(y_true_class, y_pred_class))
 #     print("Precision Score:", Metrics.precision_score(y_true_class, y_pred_class))
-#     print("Cosine Similarity:", Metrics.cosine_similarity([1, 0, 0], [0, 1, 0]))
-#     print("Cosine Similarity 2:", Metrics.cosine_similarity_v2([1, 0, 0], [0, 1, 0]))
+    print("Cosine Similarity:", Metrics.cosine_similarity([1, 0, 0], [0, 1, 0]))
+    print("Cosine Similarity 2:", Metrics.cosine_similarity_v2([1, 0, 0], [0, 1, 0]))
 #     print("Euclidean Distanc", Metrics.euclidean_distance([3, 4], [0, 0]))  # 5.0
 #     print("Euclidean Distance", Metrics.euclidean_distance([1, 2, 3], [4, 5, 6]))  # 5.196...
 
